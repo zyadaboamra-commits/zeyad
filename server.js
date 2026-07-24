@@ -6,7 +6,7 @@ const morgan     = require('morgan');
 const path       = require('path');
 const fs         = require('fs');
 
-const { initDB } = require('./config/database');
+const { initDB } = require('./database');
 
 // ======= Initialize DB =======
 const db = initDB();
