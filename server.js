@@ -40,14 +40,14 @@ app.get('/health', (req, res) => {
 });
 
 // ======= API ROUTES =======
-app.use('/api/auth',          require('./routes/auth'));
-app.use('/api/orders',        require('./routes/orders'));
-app.use('/api/shipments',     require('./routes/shipments'));
-app.use('/api/wallet',        require('./routes/wallet'));
-app.use('/api/users',         require('./routes/users'));
-app.use('/api/notifications', require('./routes/notifications'));
-app.use('/api/admin',         require('./routes/admin'));
-app.use('/api/accessibility', require('./routes/accessibility'));
+app.use('/api/auth',          require('./auth'));
+app.use('/api/orders',        require('./orders'));
+app.use('/api/shipments',     require('./shipments'));
+app.use('/api/wallet',        require('./wallet'));
+app.use('/api/users',         require('./users'));
+app.use('/api/notifications', require('./notifications'));
+app.use('/api/admin',         require('./admin'));
+app.use('/api/accessibility', require('./accessibility'));
 
 // ======= ERROR HANDLER =======
 app.use((err, req, res, next) => {
